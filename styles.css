@@ -1,0 +1,78 @@
+
+body {
+    background-color: rgb(27, 26, 26);
+
+}
+
+h1 {
+    color: antiquewhite;
+    font-size: 50px;
+    margin-left: 30px;
+    padding-bottom: 0%;
+
+
+}
+
+h2 {
+    color: rgb(57, 26, 182);
+    font-size: 80px;
+    margin-left: 30px;
+    margin-top: 2px;
+    padding-top: 0px;
+
+}
+
+.contenedor {
+    background-color: rgb(27, 26, 26);
+    color: white;
+    font-size: 25px;
+
+    width: 300px;
+    margin: 20px;
+    padding: 20px;
+
+    border: 1px solid gray;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.Preferencias {
+    display: flex;
+    gap: 20px;
+    background-color: rgb(27, 26, 26);
+    width: 2800px;
+}
+
+.galery {
+    display: flex;
+    gap: 20px;
+    background-color: rgb(27, 26, 26);
+}
+
+.Image {
+    background-color: rgb(50, 49, 49);
+    color: white;
+    font-size: 25px;
+
+    width: 300px;
+    margin: 20px;
+    padding: 20px;
+
+    border: 1px solid gray;
+    border-radius: 12px;
+    text-align: center;
+    
+
+
+
+
+    
+}
+
+img {
+    width: 300px;
+}
+
+.footer {
+    color: rgb(255, 255, 255);
+}
